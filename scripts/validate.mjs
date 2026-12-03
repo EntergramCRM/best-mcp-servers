@@ -24,7 +24,7 @@ for (const e of loadEntries()) {
 
   if (online && e.repo && e.repo.startsWith("https://github.com/")) {
     const path = e.repo.replace("https://github.com/", "").replace(/\/$/, "");
-    const headers = { "User-Agent": "awesome-unified-inbox-validator" };
+    const headers = { "User-Agent": "awesome-messaging-mcp-servers-validator" };
     if (process.env.GITHUB_TOKEN) headers.Authorization = `Bearer ${process.env.GITHUB_TOKEN}`;
     const res = await fetch(`https://api.github.com/repos/${path}`, { headers });
     if (!res.ok) { errors.push(`${where}: repo not found (${res.status})`); continue; }

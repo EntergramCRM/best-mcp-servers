@@ -1,8 +1,14 @@
-# Awesome Unified Inbox [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Awesome Messaging MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-A curated list of open-source and hosted tools for running Telegram, WhatsApp and other messaging accounts from one place: MCP servers that connect chats to AI assistants, bridges, unified inboxes, helpdesks and the libraries behind them.
+A free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps, plus the bridges, unified inboxes and libraries around them. Every entry is checked by hand and by a GitHub Action, and listing is free.
 
-Maintained by [Entergram](https://www.entergram.com). Listing is free and always will be. [Add your project](CONTRIBUTING.md).
+MCP (Model Context Protocol) servers let AI assistants such as Claude, ChatGPT, Cursor and Codex read and work with your chats. This list helps you pick one: self-hosted or hosted, open source or not, read-only or able to send.
+
+<!-- stats:start -->
+**31 projects listed:** 9 Telegram MCP servers, 8 WhatsApp MCP servers, 1 Other messaging MCP servers, 4 Bridges, 4 Unified inbox and helpdesk, 5 APIs and libraries.
+<!-- stats:end -->
+
+Maintained by [Entergram](https://www.entergram.com). Machine-readable copies: [`servers.json`](servers.json) and [`llms.txt`](llms.txt). [Add your project](CONTRIBUTING.md), free.
 
 **What is not listed:** tools built for cold or unsolicited messaging, mass DMs, member scraping or getting around platform limits. Every tool here should be used on conversations that already exist. See [CONTRIBUTING.md](CONTRIBUTING.md#scope).
 
@@ -20,7 +26,7 @@ Maintained by [Entergram](https://www.entergram.com). Listing is free and always
 
 Connect Telegram accounts to Claude, ChatGPT, Cursor and other MCP clients.
 
-- [Entergram Telegram MCP](https://www.entergram.com/telegram-mcp) ([source](https://github.com/EntergramCRM/Telegram-MCP)): Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy. **Maintainer's pick** (built by Entergram). `hosted`
+- [Telegram MCP by Entergram](https://www.entergram.com/telegram-mcp) ([source](https://github.com/EntergramCRM/Telegram-MCP)): Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy. **Maintainer's pick** (built by Entergram). `hosted`
 - [fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram): MTProto gateway with a small tool set, multi-user HTTP or stdio transport. `self-hosted` `mit`
 - [mcp-telegram](https://github.com/mcp-telegram/mcp-telegram): Connects a personal Telegram account to Claude, ChatGPT, Cursor and other MCP clients. `self-hosted` `mit`
 - [mcp-telegram (beautyfree)](https://github.com/beautyfree/mcp-telegram): MTProto server with setup guides for Claude, Cursor, VS Code, Codex and Cline. `self-hosted` `mit`
@@ -77,6 +83,23 @@ Building blocks for your own messaging tools.
 - [WAHA](https://waha.devlike.pro) ([source](https://github.com/devlikeapro/waha)): WhatsApp HTTP API you can run in Docker, with several engines to choose from. `self-hosted` `apache-2.0`
 - [whatsmeow](https://go.mau.fi/whatsmeow) ([source](https://github.com/tulir/whatsmeow)): Go library for the WhatsApp web multi-device API. `self-hosted` `mpl-2.0`
 <!-- list:end -->
+
+## FAQ
+
+**What is a messaging MCP server?**
+A small server that speaks the Model Context Protocol and gives an AI assistant tools for a chat app, for example "list my chats", "search messages" or "send a reply". The AI client (Claude, ChatGPT, Cursor and others) connects to it and calls those tools.
+
+**Are these MCP servers free?**
+Most entries are open source and free to self-host; the license is shown next to each one. Hosted entries are marked `hosted` and may have paid plans. Listing a project here is always free.
+
+**Self-hosted or hosted?**
+Self-hosted servers run on your own machine and usually need your own API credentials or session. Hosted servers run for you and usually connect with OAuth. Each entry is tagged.
+
+**Is there a Telegram MCP for several accounts?**
+Yes. The [Telegram MCP](https://www.entergram.com/telegram-mcp) by Entergram is hosted and covers many personal Telegram accounts through one OAuth connection. Some self-hosted servers, such as chigwell/telegram-mcp, also support several accounts with one session per account.
+
+**How do I get my MCP server listed?**
+Add one YAML file in `entries/` and open a pull request, or use the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md). Starring the repo is optional and only moves your pull request up the review queue.
 
 ## Contributing
 

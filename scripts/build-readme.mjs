@@ -1,4 +1,4 @@
-// Regenerates the list section of README.md from entries/*.yaml.
+// Regenerates the list in README.md, plus servers.json and llms.txt, from entries/*.yaml.
 import { readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { ROOT, CATEGORIES, loadEntries } from "./lib.mjs";
@@ -26,15 +26,44 @@ for (const [key, c] of Object.entries(CATEGORIES)) {
   }
 }
 
+const swap = (doc, a, b, body) => {
+  const i = doc.indexOf(a), j = doc.indexOf(b);
+  if (i < 0 || j < 0) throw new Error(`README.md is missing ${a}`);
+  return doc.slice(0, i + a.length) + "\n" + body.trimEnd() + "\n" + doc.slice(j);
+};
+
+const counts = Object.entries(CATEGORIES)
+  .map(([k, c]) => `${entries.filter((e) => e.category === k).length} ${c.title}`)
+  .join(", ");
+const stats = `**${entries.length} projects listed:** ${counts}.`;
+
 const file = join(ROOT, "README.md");
 const readme = readFileSync(file, "utf8");
-const i = readme.indexOf(START), j = readme.indexOf(END);
-if (i < 0 || j < 0) throw new Error("README.md is missing the list markers");
-const next = readme.slice(0, i + START.length) + "\n" + out.trimEnd() + "\n" + readme.slice(j);
+let next = swap(readme, START, END, out);
+next = swap(next, "<!-- stats:start -->", "<!-- stats:end -->", stats);
+
+// Machine-readable copies for AI crawlers and other tools.
+const json = JSON.stringify({
+  name: "Awesome Messaging MCP Servers",
+  description: "Free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps.",
+  url: "https://github.com/EntergramCRM/awesome-messaging-mcp-servers",
+  maintainer: { name: "Entergram", url: "https://www.entergram.com" },
+  license: "CC0-1.0",
+  categories: CATEGORIES,
+  entries: entries.map(({ file, ...e }) => ({ id: file.replace(/\.ya?ml$/, ""), ...e })),
+}, null, 2) + "\n";
+let llms = "# Awesome Messaging MCP Servers\n\n> Free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps, plus bridges, unified inboxes and libraries. Maintained by Entergram. Listing is free.\n";
+for (const [key, c] of Object.entries(CATEGORIES)) {
+  llms += `\n## ${c.title}\n\n`;
+  for (const e of entries.filter((x) => x.category === key)) llms += `- [${e.name}](${e.url}): ${e.description}${e.hosting ? ` (${e.hosting}${e.license ? ", " + e.license : ""})` : ""}\n`;
+}
+const extra = { "servers.json": json, "llms.txt": llms };
 if (process.argv.includes("--check")) {
-  if (next !== readme) { console.error("README.md is out of date. Run: npm run build"); process.exit(1); }
+  const stale = next !== readme || Object.entries(extra).some(([f, body]) => { try { return readFileSync(join(ROOT, f), "utf8") !== body; } catch { return true; } });
+  if (stale) { console.error("Generated files are out of date. Run: npm run build"); process.exit(1); }
   console.log("README.md is up to date");
 } else {
   writeFileSync(file, next);
+  for (const [f, body] of Object.entries(extra)) writeFileSync(join(ROOT, f), body);
   console.log(`README.md written with ${entries.length} entries`);
 }
