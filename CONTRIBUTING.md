@@ -10,7 +10,7 @@ Thanks for adding to the list. Listing is free, and every project that passes th
 2. Copy `entries/_template.yaml.example` to `entries/<your-project>.yaml` (lowercase, dashes).
 3. Fill it in and open a pull request. One project per pull request.
 
-You don't need to edit `README.md`. It is generated from `entries/` after merge.
+You don't need to edit `README.md`. Maintainers regenerate it from `entries/` (`npm run build`).
 
 **Option B: issue form**
 
