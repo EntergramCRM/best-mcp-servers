@@ -1,0 +1,23 @@
+name: Get featured
+description: Your project is listed and now shows our badge. Send us the page so we can mark it Verified.
+title: "Featured: "
+labels: ["featured-request"]
+body:
+  - type: input
+    id: entry
+    attributes:
+      label: Project name (as listed)
+    validations: { required: true }
+  - type: input
+    id: link
+    attributes:
+      label: URL of the page that shows the badge
+      description: Your "Listed on" page, website or README. It must link to https://www.entergram.com/best-mcp-servers
+    validations: { required: true }
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: The badge on that page links to the list and stays there. We recheck every month.
+          required: true

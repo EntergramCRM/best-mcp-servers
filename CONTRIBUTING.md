@@ -64,7 +64,11 @@ This is how you get featured. Verified projects get a **Verified** mark and are 
    <a href="https://www.entergram.com/best-mcp-servers"><img src="https://raw.githubusercontent.com/EntergramCRM/best-mcp-servers/main/assets/badge.svg" alt="Listed on Best MCP Servers" width="196" height="28"></a>
    ```
 
-2. Add `verified_link:` to your entry with the URL of that page, and open a pull request.
+2. Tell us where the badge is, in one of two ways:
+   - add `verified_link:` with the URL of that page to your entry in your pull request, or
+   - if you are already listed, open a [Get featured](../../issues/new?template=get-featured.yml) issue with the URL, and we add it for you.
+
+   Either way, a check opens the page and confirms the badge links to the list before the Verified mark is added.
 
 **Where to put it.** We recommend a "Listed on" or "As featured in" page that collects the directories and marketplaces your project appears in, like [ours](https://www.entergram.com/listed-on). It is useful to your visitors and reads better than a link in every page footer. Your README or docs page is fine too.
 
