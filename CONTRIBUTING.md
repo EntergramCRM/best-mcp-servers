@@ -2,7 +2,7 @@
 
 Thanks for adding to the list. Listing is free, and every project that passes the checks and fits the scope is accepted.
 
-**In short:** open a pull request, star the repo if you want a faster review, we approve it, and your project appears here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). To be featured at the top of your category, show our badge on your site and add `verified_link` ([Get verified](#get-verified)).
+**In short:** open a pull request, we review and approve it, and your project appears here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). To be featured at the top of your category, show our badge on your site and add `verified_link` ([Get verified](#get-verified)).
 
 ## How to add a project
 
@@ -72,7 +72,7 @@ The check runs on every pull request and again each month. If the badge is gone,
 
 1. A GitHub Action checks the format, the links and that the repo is maintained.
 2. A maintainer checks the scope.
-3. Starring the repo is optional. If you star it, your pull request gets the `priority` label and is reviewed first. Pull requests without a star are reviewed in the weekly batch and merged the same way.
+3. Pull requests are reviewed in a weekly batch, in the order they arrive.
 
 ## Removal
 

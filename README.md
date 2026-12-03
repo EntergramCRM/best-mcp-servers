@@ -106,12 +106,13 @@ Add one YAML file in `entries/` and open a pull request, or use the issue form. 
 Everything happens here on GitHub. Listing is free.
 
 1. **Open a pull request** that adds one YAML file to `entries/` ([how](CONTRIBUTING.md#how-to-add-a-project)). No code? Use the [issue form](../../issues/new?template=add-project.yml) and we add it for you.
-2. **Want it faster? Star the repo.** Pull requests from people who starred it get a `priority` label and are reviewed first. Without a star you are still reviewed, in the weekly batch. A star is never required to be listed.
-3. **We review and approve.** Automatic checks run first (format, live links, maintained repo, in scope), then a maintainer approves and merges.
-4. **You are listed in two places:** this README and the web directory at [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). The website updates from this repo, so you don't submit anything twice.
-5. **Want to be featured?** Show the "Listed on Best MCP Servers" badge on your website (a "Listed on" page works best) or in your README, and add that page as `verified_link` in your entry. Featured projects get a **Verified** mark and are shown at the top of their category, on GitHub and on the website. [Badge and steps](CONTRIBUTING.md#get-verified).
+2. **We review and approve.** Automatic checks run first (format, live links, maintained repo, in scope), then a maintainer approves and merges. Pull requests are reviewed in a weekly batch.
+3. **You are listed in two places:** this README and the web directory at [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). The website updates from this repo, so you don't submit anything twice.
+4. **Want to be featured?** Show the "Listed on Best MCP Servers" badge on your website (a "Listed on" page works best) or in your README, and add that page as `verified_link` in your entry. Featured projects get a **Verified** mark and are shown at the top of their category, on GitHub and on the website. [Badge and steps](CONTRIBUTING.md#get-verified).
 
 Full rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+If this list helped you find a server, a star helps other people find it too.
 
 ## Disclaimer
 
