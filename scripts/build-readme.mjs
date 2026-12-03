@@ -44,15 +44,15 @@ next = swap(next, "<!-- stats:start -->", "<!-- stats:end -->", stats);
 
 // Machine-readable copies for AI crawlers and other tools.
 const json = JSON.stringify({
-  name: "Awesome Messaging MCP Servers",
-  description: "Free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps.",
-  url: "https://github.com/EntergramCRM/awesome-messaging-mcp-servers",
+  name: "Best MCP Servers",
+  description: "Curated directory of the best MCP servers, free and paid, starting with Telegram, WhatsApp, Signal and other messaging apps.",
+  url: "https://github.com/EntergramCRM/best-mcp-servers",
   maintainer: { name: "Entergram", url: "https://www.entergram.com" },
   license: "CC0-1.0",
   categories: CATEGORIES,
   entries: entries.map(({ file, ...e }) => ({ id: file.replace(/\.ya?ml$/, ""), ...e })),
 }, null, 2) + "\n";
-let llms = "# Awesome Messaging MCP Servers\n\n> Free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps, plus bridges, unified inboxes and libraries. Maintained by Entergram. Listing is free.\n";
+let llms = "# Best MCP Servers\n\n> Curated directory of the best MCP servers, free and paid, starting with Telegram, WhatsApp, Signal and other messaging apps, plus bridges, unified inboxes and libraries. Maintained by Entergram. Listing is free.\n";
 for (const [key, c] of Object.entries(CATEGORIES)) {
   llms += `\n## ${c.title}\n\n`;
   for (const e of entries.filter((x) => x.category === key)) llms += `- [${e.name}](${e.url}): ${e.description}${e.hosting ? ` (${e.hosting}${e.license ? ", " + e.license : ""})` : ""}\n`;

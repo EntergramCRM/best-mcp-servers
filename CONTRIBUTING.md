@@ -33,6 +33,7 @@ Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpd
 ## Scope
 
 **Listed**
+- MCP servers in any category, free or paid, as long as they work and are maintained. Messaging is the first category; new categories open as entries arrive.
 - MCP servers for Telegram, WhatsApp, Signal, email and other chat apps
 - Bridges that move conversations between networks
 - Unified inbox, helpdesk and CRM tools for messaging channels
@@ -42,7 +43,7 @@ Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpd
 **Not listed**
 - Tools built for cold or unsolicited messaging, mass DMs, or getting around platform limits and bans
 - Scrapers that harvest group members or personal data
-- Projects with no working code, docs or website
+- Projects with no working code, docs or website, or with no way to try them (open source, free tier or trial)
 - Duplicates, forks with no changes, and repos with no push in the last 12 months
 
 ## What happens after you submit

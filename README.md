@@ -1,8 +1,8 @@
-# Awesome Messaging MCP Servers [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Best MCP Servers
 
-A free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps, plus the bridges, unified inboxes and libraries around them. Every entry is checked by hand and by a GitHub Action, and listing is free.
+A curated directory of the best MCP servers, free and paid, open source and hosted. It starts with messaging (Telegram, WhatsApp, Signal and other chat apps, plus bridges, unified inboxes and libraries) and grows category by category. Every entry is checked by hand and by a GitHub Action. Listing is free.
 
-MCP (Model Context Protocol) servers let AI assistants such as Claude, ChatGPT, Cursor and Codex read and work with your chats. This list helps you pick one: self-hosted or hosted, open source or not, read-only or able to send.
+MCP (Model Context Protocol) servers let AI assistants such as Claude, ChatGPT, Cursor and Codex use other apps and data. This list helps you pick one: self-hosted or hosted, open source or not, read-only or able to act.
 
 <!-- stats:start -->
 **31 projects listed:** 9 Telegram MCP servers, 8 WhatsApp MCP servers, 1 Other messaging MCP servers, 4 Bridges, 4 Unified inbox and helpdesk, 5 APIs and libraries.
@@ -86,11 +86,11 @@ Building blocks for your own messaging tools.
 
 ## FAQ
 
-**What is a messaging MCP server?**
-A small server that speaks the Model Context Protocol and gives an AI assistant tools for a chat app, for example "list my chats", "search messages" or "send a reply". The AI client (Claude, ChatGPT, Cursor and others) connects to it and calls those tools.
+**What is an MCP server?**
+A small server that speaks the Model Context Protocol and gives an AI assistant tools for another app, for example "list my chats", "search messages" or "create a ticket". The AI client (Claude, ChatGPT, Cursor and others) connects to it and calls those tools.
 
 **Are these MCP servers free?**
-Most entries are open source and free to self-host; the license is shown next to each one. Hosted entries are marked `hosted` and may have paid plans. Listing a project here is always free.
+Some are, some are not. Open-source entries show their license and are free to self-host. Hosted entries are marked `hosted` and may have paid plans. Listing a project here is always free.
 
 **Self-hosted or hosted?**
 Self-hosted servers run on your own machine and usually need your own API credentials or session. Hosted servers run for you and usually connect with OAuth. Each entry is tagged.

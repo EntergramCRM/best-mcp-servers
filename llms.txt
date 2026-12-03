@@ -1,6 +1,6 @@
-# Awesome Messaging MCP Servers
+# Best MCP Servers
 
-> Free, curated directory of MCP servers for Telegram, WhatsApp, Signal and other messaging apps, plus bridges, unified inboxes and libraries. Maintained by Entergram. Listing is free.
+> Curated directory of the best MCP servers, free and paid, starting with Telegram, WhatsApp, Signal and other messaging apps, plus bridges, unified inboxes and libraries. Maintained by Entergram. Listing is free.
 
 ## Telegram MCP servers
 
