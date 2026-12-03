@@ -3,3 +3,4 @@ url: https://github.com/verygoodplugins/whatsapp-mcp
 category: whatsapp-mcp
 description: "Lets Claude read and send WhatsApp messages from your own account."
 hosting: self-hosted
+access: read-write

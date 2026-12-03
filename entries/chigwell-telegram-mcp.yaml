@@ -4,3 +4,5 @@ category: telegram-mcp
 description: "Telethon-based server that lets MCP clients read chats, manage groups and send messages from your own account. Supports several accounts."
 hosting: self-hosted
 license: apache-2.0
+access: read-write
+multi_account: true

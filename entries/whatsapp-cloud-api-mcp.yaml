@@ -4,3 +4,4 @@ category: whatsapp-mcp
 description: "Uses the official WhatsApp Cloud API to read conversations, reply and manage contacts."
 hosting: self-hosted
 license: mit
+access: read-write

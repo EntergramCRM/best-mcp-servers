@@ -5,3 +5,5 @@ category: telegram-mcp
 description: "Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy."
 hosting: hosted
 maintainer_pick: true
+access: read-write
+multi_account: true

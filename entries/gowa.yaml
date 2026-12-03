@@ -4,3 +4,4 @@ category: apis-libraries
 description: "WhatsApp REST API with a UI, multiple accounts, webhooks and a built-in MCP server."
 hosting: self-hosted
 license: mit
+multi_account: true

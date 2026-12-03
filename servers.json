@@ -93,6 +93,8 @@
       "description": "Telethon-based server that lets MCP clients read chats, manage groups and send messages from your own account. Supports several accounts.",
       "hosting": "self-hosted",
       "license": "apache-2.0",
+      "access": "read-write",
+      "multi_account": true,
       "verified": false
     },
     {
@@ -104,6 +106,8 @@
       "description": "Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy.",
       "hosting": "hosted",
       "maintainer_pick": true,
+      "access": "read-write",
+      "multi_account": true,
       "verified": false
     },
     {
@@ -144,6 +148,7 @@
       "description": "Reads, searches and sends your WhatsApp messages from AI agents.",
       "hosting": "self-hosted",
       "license": "gpl-3.0",
+      "access": "read-write",
       "verified": false
     },
     {
@@ -154,6 +159,7 @@
       "description": "Read-only server so an AI agent can search and read your own WhatsApp messages.",
       "hosting": "self-hosted",
       "license": "mit",
+      "access": "read-only",
       "verified": false
     },
     {
@@ -164,6 +170,7 @@
       "description": "WhatsApp REST API with a UI, multiple accounts, webhooks and a built-in MCP server.",
       "hosting": "self-hosted",
       "license": "mit",
+      "multi_account": true,
       "verified": false
     },
     {
@@ -248,6 +255,7 @@
       "description": "Read-only server: search chats, read messages and download attachments without the ability to send.",
       "hosting": "self-hosted",
       "license": "apache-2.0",
+      "access": "read-only",
       "verified": false
     },
     {
@@ -267,6 +275,7 @@
       "category": "whatsapp-mcp",
       "description": "Lets Claude read and send WhatsApp messages from your own account.",
       "hosting": "self-hosted",
+      "access": "read-write",
       "verified": false
     },
     {
@@ -297,6 +306,7 @@
       "description": "Uses the official WhatsApp Cloud API to read conversations, reply and manage contacts.",
       "hosting": "self-hosted",
       "license": "mit",
+      "access": "read-write",
       "verified": false
     },
     {

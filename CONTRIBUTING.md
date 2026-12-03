@@ -28,6 +28,8 @@ category: telegram-mcp              # see the list below
 description: One sentence, under 160 characters, saying what it does and for whom.
 hosting: self-hosted                # self-hosted, hosted or both
 license: mit                        # optional, SPDX id in lowercase
+access: read-write                  # optional, read-only or read-write
+multi_account: true                 # optional, true if one install covers several accounts
 ```
 
 Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpdesk`, `apis-libraries`.

@@ -4,3 +4,4 @@ category: whatsapp-mcp
 description: "Reads, searches and sends your WhatsApp messages from AI agents."
 hosting: self-hosted
 license: gpl-3.0
+access: read-write

@@ -4,3 +4,4 @@ category: telegram-mcp
 description: "Read-only server: search chats, read messages and download attachments without the ability to send."
 hosting: self-hosted
 license: apache-2.0
+access: read-only
