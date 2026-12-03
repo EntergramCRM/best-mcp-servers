@@ -101,14 +101,18 @@ Yes. The [Telegram MCP](https://www.entergram.com/telegram-mcp) by Entergram is 
 **How do I get my MCP server listed?**
 Add one YAML file in `entries/` and open a pull request, or use the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md). Starring the repo is optional and only moves your pull request up the review queue.
 
-## Contributing
+## How it works
 
-1. Add one YAML file to `entries/` (copy [`entries/_template.yaml.example`](entries/_template.yaml.example)), or open an [issue with the form](../../issues/new?template=add-project.yml) and we will add it for you.
-2. Checks run automatically. If they pass and the project fits the scope, it gets merged.
-3. Want the Verified mark and a spot at the top of your category? Show the badge on your site. See [Get verified](CONTRIBUTING.md#get-verified).
-4. Starring the repo is never required. If you do star it, your pull request gets a `priority` label and is reviewed first.
+Everything happens here on GitHub. Listing is free.
+
+1. **Open a pull request** that adds one YAML file to `entries/` ([how](CONTRIBUTING.md#how-to-add-a-project)). No code? Use the [issue form](../../issues/new?template=add-project.yml) and we add it for you.
+2. **We review and approve.** Automatic checks run first (format, live links, maintained repo, in scope), then a maintainer approves and merges. Pull requests are reviewed in a weekly batch.
+3. **You are listed in two places:** this README and the web directory at [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). The website updates from this repo, so you don't submit anything twice.
+4. **Want to be featured?** Show the "Listed on Best MCP Servers" badge on your website (a "Listed on" page works best) or in your README, and add that page as `verified_link` in your entry. Featured projects get a **Verified** mark and are shown at the top of their category, on GitHub and on the website. [Badge and steps](CONTRIBUTING.md#get-verified).
 
 Full rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+If this list helped you find a server, a star helps other people find it too.
 
 ## Disclaimer
 

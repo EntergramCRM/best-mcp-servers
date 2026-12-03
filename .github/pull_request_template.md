@@ -4,4 +4,4 @@
 - [ ] The project is not built for cold or unsolicited messaging, mass DMs or scraping
 - [ ] I own this project or have the right to list it
 
-Starring the repo is optional. If you have starred it, this pull request gets the `priority` label automatically.
+If this list is useful to you, a star helps other people find it.

@@ -4,3 +4,4 @@ category: whatsapp-mcp
 description: "Read-only server so an AI agent can search and read your own WhatsApp messages."
 hosting: self-hosted
 license: mit
+access: read-only

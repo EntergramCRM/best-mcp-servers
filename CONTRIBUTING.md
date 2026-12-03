@@ -2,6 +2,8 @@
 
 Thanks for adding to the list. Listing is free, and every project that passes the checks and fits the scope is accepted.
 
+**In short:** open a pull request, we review and approve it, and your project appears here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). To be featured at the top of your category, show our badge on your site and add `verified_link` ([Get verified](#get-verified)).
+
 ## How to add a project
 
 **Option A: pull request**
@@ -26,6 +28,8 @@ category: telegram-mcp              # see the list below
 description: One sentence, under 160 characters, saying what it does and for whom.
 hosting: self-hosted                # self-hosted, hosted or both
 license: mit                        # optional, SPDX id in lowercase
+access: read-write                  # optional, read-only or read-write
+multi_account: true                 # optional, true if one install covers several accounts
 ```
 
 Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpdesk`, `apis-libraries`.
@@ -48,7 +52,7 @@ Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpd
 
 ## Get verified
 
-Verified projects get a **Verified** mark and are shown at the top of their category, here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). It is free.
+This is how you get featured. Verified projects get a **Verified** mark and are shown at the top of their category, here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). It is free.
 
 1. Show the badge on a page of your own website or in your README:
 
@@ -70,7 +74,7 @@ The check runs on every pull request and again each month. If the badge is gone,
 
 1. A GitHub Action checks the format, the links and that the repo is maintained.
 2. A maintainer checks the scope.
-3. Starring the repo is optional. If you star it, your pull request gets the `priority` label and is reviewed first. Pull requests without a star are reviewed in the weekly batch and merged the same way.
+3. Pull requests are reviewed in a weekly batch, in the order they arrive.
 
 ## Removal
 

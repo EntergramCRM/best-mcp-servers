@@ -14,6 +14,8 @@ for (const e of loadEntries()) {
   for (const k of REQUIRED) if (!e[k]) errors.push(`${where}: missing "${k}"`);
   if (e.category && !CATEGORIES[e.category]) errors.push(`${where}: unknown category "${e.category}"`);
   if (e.hosting && !HOSTING.includes(e.hosting)) errors.push(`${where}: hosting must be one of ${HOSTING.join(", ")}`);
+  if (e.access && !["read-only", "read-write"].includes(e.access)) errors.push(`${where}: access must be read-only or read-write`);
+  if (e.multi_account !== undefined && typeof e.multi_account !== "boolean") errors.push(`${where}: multi_account must be true or false`);
   if (e.description && e.description.length > 160) errors.push(`${where}: description is over 160 characters`);
   if (e.description && /[–—]/.test(e.description)) errors.push(`${where}: use a comma or period instead of a long dash`);
   for (const k of ["url", "repo", "website", "verified_link"]) if (e[k] && !/^https:\/\//.test(e[k])) errors.push(`${where}: "${k}" must start with https://`);
