@@ -2,6 +2,8 @@
 
 Thanks for adding to the list. Listing is free, and every project that passes the checks and fits the scope is accepted.
 
+**In short:** open a pull request, star the repo if you want a faster review, we approve it, and your project appears here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). To be featured at the top of your category, show our badge on your site and add `verified_link` ([Get verified](#get-verified)).
+
 ## How to add a project
 
 **Option A: pull request**
@@ -48,7 +50,7 @@ Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpd
 
 ## Get verified
 
-Verified projects get a **Verified** mark and are shown at the top of their category, here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). It is free.
+This is how you get featured. Verified projects get a **Verified** mark and are shown at the top of their category, here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). It is free.
 
 1. Show the badge on a page of your own website or in your README:
 
