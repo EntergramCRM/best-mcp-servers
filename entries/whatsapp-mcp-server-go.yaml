@@ -1,0 +1,6 @@
+name: whatsapp-mcp-server (Go gateway)
+url: https://github.com/BrOrlandi/whatsapp-mcp-server
+category: whatsapp-mcp
+description: "Self-hosted Go gateway with an admin panel that connects WhatsApp to AI agents over MCP."
+hosting: self-hosted
+license: mit

@@ -1,0 +1,6 @@
+name: telegram-mcp-tdlib
+url: https://github.com/tolboy/telegram-mcp-tdlib
+category: telegram-mcp
+description: "TDLib-based server for the JVM, written in Kotlin."
+hosting: self-hosted
+license: apache-2.0

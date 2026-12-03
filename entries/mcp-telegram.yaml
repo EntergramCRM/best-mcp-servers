@@ -1,0 +1,6 @@
+name: mcp-telegram
+url: https://github.com/mcp-telegram/mcp-telegram
+category: telegram-mcp
+description: "Connects a personal Telegram account to Claude, ChatGPT, Cursor and other MCP clients."
+hosting: self-hosted
+license: mit

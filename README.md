@@ -1,0 +1,95 @@
+# Awesome Unified Inbox [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+A curated list of open-source and hosted tools for running Telegram, WhatsApp and other messaging accounts from one place: MCP servers that connect chats to AI assistants, bridges, unified inboxes, helpdesks and the libraries behind them.
+
+Maintained by [Entergram](https://www.entergram.com). Listing is free and always will be. [Add your project](CONTRIBUTING.md).
+
+**What is not listed:** tools built for cold or unsolicited messaging, mass DMs, member scraping or getting around platform limits. Every tool here should be used on conversations that already exist. See [CONTRIBUTING.md](CONTRIBUTING.md#scope).
+
+<!-- list:start -->
+## Contents
+
+- [Telegram MCP servers](#telegram-mcp-servers)
+- [WhatsApp MCP servers](#whatsapp-mcp-servers)
+- [Other messaging MCP servers](#other-messaging-mcp-servers)
+- [Bridges](#bridges)
+- [Unified inbox and helpdesk](#unified-inbox-and-helpdesk)
+- [APIs and libraries](#apis-and-libraries)
+
+## Telegram MCP servers
+
+Connect Telegram accounts to Claude, ChatGPT, Cursor and other MCP clients.
+
+- [Entergram Telegram MCP](https://www.entergram.com/telegram-mcp) ([source](https://github.com/EntergramCRM/Telegram-MCP)): Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy. **Maintainer's pick** (built by Entergram). `hosted`
+- [fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram): MTProto gateway with a small tool set, multi-user HTTP or stdio transport. `self-hosted` `mit`
+- [mcp-telegram](https://github.com/mcp-telegram/mcp-telegram): Connects a personal Telegram account to Claude, ChatGPT, Cursor and other MCP clients. `self-hosted` `mit`
+- [mcp-telegram (beautyfree)](https://github.com/beautyfree/mcp-telegram): MTProto server with setup guides for Claude, Cursor, VS Code, Codex and Cline. `self-hosted` `mit`
+- [telegram-mcp (chaindead)](https://github.com/chaindead/telegram-mcp): Go server for dialogs, messages, drafts and read status on a personal Telegram account. `self-hosted` `mit`
+- [telegram-mcp (chigwell)](https://github.com/chigwell/telegram-mcp): Telethon-based server that lets MCP clients read chats, manage groups and send messages from your own account. Supports several accounts. `self-hosted` `apache-2.0`
+- [Telegram-mcp (Rust)](https://github.com/KiaroSama/Telegram-mcp): Native Rust server built on grammers with a very large tool set covering most of the Telegram API. `self-hosted` `gpl-3.0`
+- [telegram-mcp-readonly](https://github.com/mshykhov/telegram-mcp-readonly): Read-only server: search chats, read messages and download attachments without the ability to send. `self-hosted` `apache-2.0`
+- [telegram-mcp-tdlib](https://github.com/tolboy/telegram-mcp-tdlib): TDLib-based server for the JVM, written in Kotlin. `self-hosted` `apache-2.0`
+
+## WhatsApp MCP servers
+
+Connect WhatsApp to AI assistants and agents through MCP.
+
+- [wamcp](https://github.com/delltrak/wamcp): WhatsApp server for AI agents with a broad tool set. `self-hosted`
+- [WhatsApp Cloud API MCP](https://github.com/FredShred7/whatsapp-mcp-server): Uses the official WhatsApp Cloud API to read conversations, reply and manage contacts. `self-hosted` `mit`
+- [WhatsApp MCP Local](https://github.com/BrOrlandi/whatsapp-mcp-local): Desktop app for macOS, Windows and Linux that runs a WhatsApp MCP on your own machine. `self-hosted` `mit`
+- [whatsapp-mcp (felipeadeildo)](https://github.com/felipeadeildo/whatsapp-mcp): Reads, searches and sends your WhatsApp messages from AI agents. `self-hosted` `gpl-3.0`
+- [whatsapp-mcp (read-only)](https://github.com/finereli/whatsapp-mcp): Read-only server so an AI agent can search and read your own WhatsApp messages. `self-hosted` `mit`
+- [whatsapp-mcp (verygoodplugins)](https://github.com/verygoodplugins/whatsapp-mcp): Lets Claude read and send WhatsApp messages from your own account. `self-hosted`
+- [whatsapp-mcp-server (Go gateway)](https://github.com/BrOrlandi/whatsapp-mcp-server): Self-hosted Go gateway with an admin panel that connects WhatsApp to AI agents over MCP. `self-hosted` `mit`
+- [whatsapp-mcp-ts](https://github.com/jlucaso1/whatsapp-mcp-ts): TypeScript server built on Baileys. `self-hosted`
+
+## Other messaging MCP servers
+
+Signal, email and other chat apps over MCP.
+
+- [signal-mcp](https://github.com/googlarz/signal-mcp): Signal for AI assistants: an MCP server and CLI with searchable local message history. `self-hosted` `mit`
+
+## Bridges
+
+Move conversations between messaging networks, for example into Matrix.
+
+- [Beeper bridge-manager](https://github.com/beeper/bridge-manager): Runs self-hosted bridges against the Beeper Matrix server. `self-hosted` `apache-2.0`
+- [mautrix-signal](https://go.mau.fi/mautrix-signal/) ([source](https://github.com/mautrix/signal)): Matrix puppeting bridge for Signal. `self-hosted` `agpl-3.0`
+- [mautrix-telegram](https://go.mau.fi/mautrix-telegram/) ([source](https://github.com/mautrix/telegram)): Matrix puppeting bridge for Telegram. `self-hosted` `agpl-3.0`
+- [mautrix-whatsapp](https://go.mau.fi/mautrix-whatsapp/) ([source](https://github.com/mautrix/whatsapp)): Matrix puppeting bridge for WhatsApp. `self-hosted` `agpl-3.0`
+
+## Unified inbox and helpdesk
+
+One place for a team to answer chats from several channels.
+
+- [Entergram](https://www.entergram.com): Telegram CRM that puts 100+ personal Telegram accounts in one interface, with pipeline, tickets and analytics for teams. **Maintainer's pick** (built by Entergram). `hosted`
+- [Chatwoot](https://www.chatwoot.com) ([source](https://github.com/chatwoot/chatwoot)): Open-source omnichannel support desk covering live chat, email, WhatsApp, Telegram and more. `both`
+- [Libredesk](https://libredesk.io) ([source](https://github.com/abhinavxd/libredesk)): Self-hosted customer support desk shipped as a single binary. `self-hosted` `agpl-3.0`
+- [unified-inbox (Zernio)](https://github.com/zernio-dev/unified-inbox): Open-source unified inbox for WhatsApp, Instagram, Messenger, Telegram, X and more. `self-hosted` `mit`
+
+## APIs and libraries
+
+Building blocks for your own messaging tools.
+
+- [Baileys](https://baileys.wiki) ([source](https://github.com/WhiskeySockets/Baileys)): Socket-based TypeScript and JavaScript library for WhatsApp Web. `self-hosted` `mit`
+- [Evolution API](https://evolutionfoundation.com.br) ([source](https://github.com/evolution-foundation/evolution-api)): Open-source WhatsApp integration API, often paired with Chatwoot. `self-hosted`
+- [GOWA](https://github.com/aldinokemal/go-whatsapp-web-multidevice): WhatsApp REST API with a UI, multiple accounts, webhooks and a built-in MCP server. `self-hosted` `mit`
+- [WAHA](https://waha.devlike.pro) ([source](https://github.com/devlikeapro/waha)): WhatsApp HTTP API you can run in Docker, with several engines to choose from. `self-hosted` `apache-2.0`
+- [whatsmeow](https://go.mau.fi/whatsmeow) ([source](https://github.com/tulir/whatsmeow)): Go library for the WhatsApp web multi-device API. `self-hosted` `mpl-2.0`
+<!-- list:end -->
+
+## Contributing
+
+1. Add one YAML file to `entries/` (copy [`entries/_template.yaml.example`](entries/_template.yaml.example)), or open an [issue with the form](../../issues/new?template=add-project.yml) and we will add it for you.
+2. Checks run automatically. If they pass and the project fits the scope, it gets merged.
+3. Starring the repo is never required. If you do star it, your pull request gets a `priority` label and is reviewed first.
+
+Full rules: [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Disclaimer
+
+A listing does not mean Entergram endorses, audits or supports a project. Descriptions are written for clarity and may be edited. Entries that go offline, stop being maintained or change scope are removed.
+
+## License
+
+[CC0 1.0](LICENSE). The list is public domain; each project keeps its own license.

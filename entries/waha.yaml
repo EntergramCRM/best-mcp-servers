@@ -1,0 +1,7 @@
+name: WAHA
+url: https://waha.devlike.pro
+repo: https://github.com/devlikeapro/waha
+category: apis-libraries
+description: "WhatsApp HTTP API you can run in Docker, with several engines to choose from."
+hosting: self-hosted
+license: apache-2.0

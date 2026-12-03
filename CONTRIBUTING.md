@@ -1,0 +1,63 @@
+# Contributing
+
+Thanks for adding to the list. Listing is free, and every project that passes the checks and fits the scope is accepted.
+
+## How to add a project
+
+**Option A: pull request**
+
+1. Fork the repo.
+2. Copy `entries/_template.yaml.example` to `entries/<your-project>.yaml` (lowercase, dashes).
+3. Fill it in and open a pull request. One project per pull request.
+
+You don't need to edit `README.md`. It is generated from `entries/` after merge.
+
+**Option B: issue form**
+
+Open an [Add a project](../../issues/new?template=add-project.yml) issue and we will create the entry for you.
+
+## Entry format
+
+```yaml
+name: My Telegram MCP
+url: https://example.com            # main link (website, or the repo if there is no site)
+repo: https://github.com/me/my-mcp  # optional, source code
+category: telegram-mcp              # see the list below
+description: One sentence, under 160 characters, saying what it does and for whom.
+hosting: self-hosted                # self-hosted, hosted or both
+license: mit                        # optional, SPDX id in lowercase
+```
+
+Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpdesk`, `apis-libraries`.
+
+## Scope
+
+**Listed**
+- MCP servers for Telegram, WhatsApp, Signal, email and other chat apps
+- Bridges that move conversations between networks
+- Unified inbox, helpdesk and CRM tools for messaging channels
+- Libraries and APIs that these tools are built on
+- Agent templates and workflows built on the above
+
+**Not listed**
+- Tools built for cold or unsolicited messaging, mass DMs, or getting around platform limits and bans
+- Scrapers that harvest group members or personal data
+- Projects with no working code, docs or website
+- Duplicates, forks with no changes, and repos with no push in the last 12 months
+
+## What happens after you submit
+
+1. A GitHub Action checks the format, the links and that the repo is maintained.
+2. A maintainer checks the scope.
+3. Starring the repo is optional. If you star it, your pull request gets the `priority` label and is reviewed first. Pull requests without a star are reviewed in the weekly batch and merged the same way.
+
+## Removal
+
+We remove entries that go offline, are archived, stop being maintained for 12 months, change into something out of scope, or are reported for abuse. If you own a project and want it removed, open an issue.
+
+## Terms
+
+- Listing is free. We never charge for a listing.
+- We may edit descriptions for clarity and length, and we choose the category.
+- Submitting means you own the project or have the right to list it.
+- A listing does not mean Entergram endorses, audits or supports the project.

@@ -1,0 +1,5 @@
+name: whatsapp-mcp-ts
+url: https://github.com/jlucaso1/whatsapp-mcp-ts
+category: whatsapp-mcp
+description: "TypeScript server built on Baileys."
+hosting: self-hosted

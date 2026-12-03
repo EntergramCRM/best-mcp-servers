@@ -1,0 +1,6 @@
+name: telegram-mcp (chigwell)
+url: https://github.com/chigwell/telegram-mcp
+category: telegram-mcp
+description: "Telethon-based server that lets MCP clients read chats, manage groups and send messages from your own account. Supports several accounts."
+hosting: self-hosted
+license: apache-2.0

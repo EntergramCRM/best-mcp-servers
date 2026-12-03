@@ -1,0 +1,6 @@
+name: signal-mcp
+url: https://github.com/googlarz/signal-mcp
+category: other-mcp
+description: "Signal for AI assistants: an MCP server and CLI with searchable local message history."
+hosting: self-hosted
+license: mit

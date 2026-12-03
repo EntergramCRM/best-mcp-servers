@@ -1,0 +1,7 @@
+name: whatsmeow
+url: https://go.mau.fi/whatsmeow
+repo: https://github.com/tulir/whatsmeow
+category: apis-libraries
+description: "Go library for the WhatsApp web multi-device API."
+hosting: self-hosted
+license: mpl-2.0

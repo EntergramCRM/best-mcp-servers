@@ -1,0 +1,6 @@
+name: Evolution API
+url: https://evolutionfoundation.com.br
+repo: https://github.com/evolution-foundation/evolution-api
+category: apis-libraries
+description: "Open-source WhatsApp integration API, often paired with Chatwoot."
+hosting: self-hosted

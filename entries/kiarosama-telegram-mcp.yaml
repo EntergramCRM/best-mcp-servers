@@ -1,0 +1,6 @@
+name: Telegram-mcp (Rust)
+url: https://github.com/KiaroSama/Telegram-mcp
+category: telegram-mcp
+description: "Native Rust server built on grammers with a very large tool set covering most of the Telegram API."
+hosting: self-hosted
+license: gpl-3.0

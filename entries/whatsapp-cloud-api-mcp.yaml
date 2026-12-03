@@ -1,0 +1,6 @@
+name: WhatsApp Cloud API MCP
+url: https://github.com/FredShred7/whatsapp-mcp-server
+category: whatsapp-mcp
+description: "Uses the official WhatsApp Cloud API to read conversations, reply and manage contacts."
+hosting: self-hosted
+license: mit

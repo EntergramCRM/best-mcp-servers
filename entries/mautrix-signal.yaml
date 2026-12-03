@@ -1,0 +1,7 @@
+name: mautrix-signal
+url: https://go.mau.fi/mautrix-signal/
+repo: https://github.com/mautrix/signal
+category: bridges
+description: "Matrix puppeting bridge for Signal."
+hosting: self-hosted
+license: agpl-3.0

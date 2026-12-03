@@ -1,0 +1,7 @@
+name: Baileys
+url: https://baileys.wiki
+repo: https://github.com/WhiskeySockets/Baileys
+category: apis-libraries
+description: "Socket-based TypeScript and JavaScript library for WhatsApp Web."
+hosting: self-hosted
+license: mit

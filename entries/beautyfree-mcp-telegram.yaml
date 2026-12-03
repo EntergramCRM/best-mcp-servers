@@ -1,0 +1,6 @@
+name: mcp-telegram (beautyfree)
+url: https://github.com/beautyfree/mcp-telegram
+category: telegram-mcp
+description: "MTProto server with setup guides for Claude, Cursor, VS Code, Codex and Cline."
+hosting: self-hosted
+license: mit

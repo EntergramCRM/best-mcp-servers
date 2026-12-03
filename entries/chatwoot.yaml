@@ -1,0 +1,6 @@
+name: Chatwoot
+url: https://www.chatwoot.com
+repo: https://github.com/chatwoot/chatwoot
+category: inbox-helpdesk
+description: "Open-source omnichannel support desk covering live chat, email, WhatsApp, Telegram and more."
+hosting: both

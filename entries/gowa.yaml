@@ -1,0 +1,6 @@
+name: GOWA
+url: https://github.com/aldinokemal/go-whatsapp-web-multidevice
+category: apis-libraries
+description: "WhatsApp REST API with a UI, multiple accounts, webhooks and a built-in MCP server."
+hosting: self-hosted
+license: mit

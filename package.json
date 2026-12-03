@@ -1,0 +1,12 @@
+{
+  "name": "awesome-unified-inbox",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate.mjs",
+    "validate:online": "node scripts/validate.mjs --online",
+    "build": "node scripts/build-readme.mjs",
+    "check": "node scripts/validate.mjs && node scripts/build-readme.mjs --check"
+  },
+  "dependencies": { "yaml": "^2.6.0" }
+}

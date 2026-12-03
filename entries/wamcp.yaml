@@ -1,0 +1,5 @@
+name: wamcp
+url: https://github.com/delltrak/wamcp
+category: whatsapp-mcp
+description: "WhatsApp server for AI agents with a broad tool set."
+hosting: self-hosted

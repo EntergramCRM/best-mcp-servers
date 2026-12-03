@@ -1,0 +1,6 @@
+name: unified-inbox (Zernio)
+url: https://github.com/zernio-dev/unified-inbox
+category: inbox-helpdesk
+description: "Open-source unified inbox for WhatsApp, Instagram, Messenger, Telegram, X and more."
+hosting: self-hosted
+license: mit

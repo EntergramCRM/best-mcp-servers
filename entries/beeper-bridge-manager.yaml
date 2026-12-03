@@ -1,0 +1,6 @@
+name: Beeper bridge-manager
+url: https://github.com/beeper/bridge-manager
+category: bridges
+description: "Runs self-hosted bridges against the Beeper Matrix server."
+hosting: self-hosted
+license: apache-2.0

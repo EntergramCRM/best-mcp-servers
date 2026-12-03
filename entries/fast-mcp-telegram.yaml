@@ -1,0 +1,6 @@
+name: fast-mcp-telegram
+url: https://github.com/leshchenko1979/fast-mcp-telegram
+category: telegram-mcp
+description: "MTProto gateway with a small tool set, multi-user HTTP or stdio transport."
+hosting: self-hosted
+license: mit

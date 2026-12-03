@@ -1,0 +1,7 @@
+name: mautrix-telegram
+url: https://go.mau.fi/mautrix-telegram/
+repo: https://github.com/mautrix/telegram
+category: bridges
+description: "Matrix puppeting bridge for Telegram."
+hosting: self-hosted
+license: agpl-3.0

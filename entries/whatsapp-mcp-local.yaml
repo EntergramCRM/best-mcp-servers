@@ -1,0 +1,6 @@
+name: WhatsApp MCP Local
+url: https://github.com/BrOrlandi/whatsapp-mcp-local
+category: whatsapp-mcp
+description: "Desktop app for macOS, Windows and Linux that runs a WhatsApp MCP on your own machine."
+hosting: self-hosted
+license: mit

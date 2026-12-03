@@ -1,0 +1,6 @@
+name: telegram-mcp (chaindead)
+url: https://github.com/chaindead/telegram-mcp
+category: telegram-mcp
+description: "Go server for dialogs, messages, drafts and read status on a personal Telegram account."
+hosting: self-hosted
+license: mit
