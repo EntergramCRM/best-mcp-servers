@@ -105,7 +105,8 @@ Add one YAML file in `entries/` and open a pull request, or use the issue form. 
 
 1. Add one YAML file to `entries/` (copy [`entries/_template.yaml.example`](entries/_template.yaml.example)), or open an [issue with the form](../../issues/new?template=add-project.yml) and we will add it for you.
 2. Checks run automatically. If they pass and the project fits the scope, it gets merged.
-3. Starring the repo is never required. If you do star it, your pull request gets a `priority` label and is reviewed first.
+3. Want the Verified mark and a spot at the top of your category? Show the badge on your site. See [Get verified](CONTRIBUTING.md#get-verified).
+4. Starring the repo is never required. If you do star it, your pull request gets a `priority` label and is reviewed first.
 
 Full rules: [CONTRIBUTING.md](CONTRIBUTING.md).
 

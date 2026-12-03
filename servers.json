@@ -42,7 +42,8 @@
       "category": "apis-libraries",
       "description": "Socket-based TypeScript and JavaScript library for WhatsApp Web.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "beautyfree-mcp-telegram",
@@ -51,7 +52,8 @@
       "category": "telegram-mcp",
       "description": "MTProto server with setup guides for Claude, Cursor, VS Code, Codex and Cline.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "beeper-bridge-manager",
@@ -60,7 +62,8 @@
       "category": "bridges",
       "description": "Runs self-hosted bridges against the Beeper Matrix server.",
       "hosting": "self-hosted",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "verified": false
     },
     {
       "id": "chaindead-telegram-mcp",
@@ -69,7 +72,8 @@
       "category": "telegram-mcp",
       "description": "Go server for dialogs, messages, drafts and read status on a personal Telegram account.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "chatwoot",
@@ -78,7 +82,8 @@
       "repo": "https://github.com/chatwoot/chatwoot",
       "category": "inbox-helpdesk",
       "description": "Open-source omnichannel support desk covering live chat, email, WhatsApp, Telegram and more.",
-      "hosting": "both"
+      "hosting": "both",
+      "verified": false
     },
     {
       "id": "chigwell-telegram-mcp",
@@ -87,7 +92,8 @@
       "category": "telegram-mcp",
       "description": "Telethon-based server that lets MCP clients read chats, manage groups and send messages from your own account. Supports several accounts.",
       "hosting": "self-hosted",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "verified": false
     },
     {
       "id": "entergram-telegram-mcp",
@@ -97,7 +103,8 @@
       "category": "telegram-mcp",
       "description": "Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy.",
       "hosting": "hosted",
-      "maintainer_pick": true
+      "maintainer_pick": true,
+      "verified": false
     },
     {
       "id": "entergram",
@@ -106,7 +113,8 @@
       "category": "inbox-helpdesk",
       "description": "Telegram CRM that puts 100+ personal Telegram accounts in one interface, with pipeline, tickets and analytics for teams.",
       "hosting": "hosted",
-      "maintainer_pick": true
+      "maintainer_pick": true,
+      "verified": false
     },
     {
       "id": "evolution-api",
@@ -115,7 +123,8 @@
       "repo": "https://github.com/evolution-foundation/evolution-api",
       "category": "apis-libraries",
       "description": "Open-source WhatsApp integration API, often paired with Chatwoot.",
-      "hosting": "self-hosted"
+      "hosting": "self-hosted",
+      "verified": false
     },
     {
       "id": "fast-mcp-telegram",
@@ -124,7 +133,8 @@
       "category": "telegram-mcp",
       "description": "MTProto gateway with a small tool set, multi-user HTTP or stdio transport.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "felipeadeildo-whatsapp-mcp",
@@ -133,7 +143,8 @@
       "category": "whatsapp-mcp",
       "description": "Reads, searches and sends your WhatsApp messages from AI agents.",
       "hosting": "self-hosted",
-      "license": "gpl-3.0"
+      "license": "gpl-3.0",
+      "verified": false
     },
     {
       "id": "finereli-whatsapp-mcp",
@@ -142,7 +153,8 @@
       "category": "whatsapp-mcp",
       "description": "Read-only server so an AI agent can search and read your own WhatsApp messages.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "gowa",
@@ -151,7 +163,8 @@
       "category": "apis-libraries",
       "description": "WhatsApp REST API with a UI, multiple accounts, webhooks and a built-in MCP server.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "kiarosama-telegram-mcp",
@@ -160,7 +173,8 @@
       "category": "telegram-mcp",
       "description": "Native Rust server built on grammers with a very large tool set covering most of the Telegram API.",
       "hosting": "self-hosted",
-      "license": "gpl-3.0"
+      "license": "gpl-3.0",
+      "verified": false
     },
     {
       "id": "libredesk",
@@ -170,7 +184,8 @@
       "category": "inbox-helpdesk",
       "description": "Self-hosted customer support desk shipped as a single binary.",
       "hosting": "self-hosted",
-      "license": "agpl-3.0"
+      "license": "agpl-3.0",
+      "verified": false
     },
     {
       "id": "mautrix-signal",
@@ -180,7 +195,8 @@
       "category": "bridges",
       "description": "Matrix puppeting bridge for Signal.",
       "hosting": "self-hosted",
-      "license": "agpl-3.0"
+      "license": "agpl-3.0",
+      "verified": false
     },
     {
       "id": "mautrix-telegram",
@@ -190,7 +206,8 @@
       "category": "bridges",
       "description": "Matrix puppeting bridge for Telegram.",
       "hosting": "self-hosted",
-      "license": "agpl-3.0"
+      "license": "agpl-3.0",
+      "verified": false
     },
     {
       "id": "mautrix-whatsapp",
@@ -200,7 +217,8 @@
       "category": "bridges",
       "description": "Matrix puppeting bridge for WhatsApp.",
       "hosting": "self-hosted",
-      "license": "agpl-3.0"
+      "license": "agpl-3.0",
+      "verified": false
     },
     {
       "id": "mcp-telegram",
@@ -209,7 +227,8 @@
       "category": "telegram-mcp",
       "description": "Connects a personal Telegram account to Claude, ChatGPT, Cursor and other MCP clients.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "signal-mcp",
@@ -218,7 +237,8 @@
       "category": "other-mcp",
       "description": "Signal for AI assistants: an MCP server and CLI with searchable local message history.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "telegram-mcp-readonly",
@@ -227,7 +247,8 @@
       "category": "telegram-mcp",
       "description": "Read-only server: search chats, read messages and download attachments without the ability to send.",
       "hosting": "self-hosted",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "verified": false
     },
     {
       "id": "telegram-mcp-tdlib",
@@ -236,7 +257,8 @@
       "category": "telegram-mcp",
       "description": "TDLib-based server for the JVM, written in Kotlin.",
       "hosting": "self-hosted",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "verified": false
     },
     {
       "id": "verygoodplugins-whatsapp-mcp",
@@ -244,7 +266,8 @@
       "url": "https://github.com/verygoodplugins/whatsapp-mcp",
       "category": "whatsapp-mcp",
       "description": "Lets Claude read and send WhatsApp messages from your own account.",
-      "hosting": "self-hosted"
+      "hosting": "self-hosted",
+      "verified": false
     },
     {
       "id": "waha",
@@ -254,7 +277,8 @@
       "category": "apis-libraries",
       "description": "WhatsApp HTTP API you can run in Docker, with several engines to choose from.",
       "hosting": "self-hosted",
-      "license": "apache-2.0"
+      "license": "apache-2.0",
+      "verified": false
     },
     {
       "id": "wamcp",
@@ -262,7 +286,8 @@
       "url": "https://github.com/delltrak/wamcp",
       "category": "whatsapp-mcp",
       "description": "WhatsApp server for AI agents with a broad tool set.",
-      "hosting": "self-hosted"
+      "hosting": "self-hosted",
+      "verified": false
     },
     {
       "id": "whatsapp-cloud-api-mcp",
@@ -271,7 +296,8 @@
       "category": "whatsapp-mcp",
       "description": "Uses the official WhatsApp Cloud API to read conversations, reply and manage contacts.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "whatsapp-mcp-local",
@@ -280,7 +306,8 @@
       "category": "whatsapp-mcp",
       "description": "Desktop app for macOS, Windows and Linux that runs a WhatsApp MCP on your own machine.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "whatsapp-mcp-server-go",
@@ -289,7 +316,8 @@
       "category": "whatsapp-mcp",
       "description": "Self-hosted Go gateway with an admin panel that connects WhatsApp to AI agents over MCP.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     },
     {
       "id": "whatsapp-mcp-ts",
@@ -297,7 +325,8 @@
       "url": "https://github.com/jlucaso1/whatsapp-mcp-ts",
       "category": "whatsapp-mcp",
       "description": "TypeScript server built on Baileys.",
-      "hosting": "self-hosted"
+      "hosting": "self-hosted",
+      "verified": false
     },
     {
       "id": "whatsmeow",
@@ -307,7 +336,8 @@
       "category": "apis-libraries",
       "description": "Go library for the WhatsApp web multi-device API.",
       "hosting": "self-hosted",
-      "license": "mpl-2.0"
+      "license": "mpl-2.0",
+      "verified": false
     },
     {
       "id": "zernio-unified-inbox",
@@ -316,7 +346,8 @@
       "category": "inbox-helpdesk",
       "description": "Open-source unified inbox for WhatsApp, Instagram, Messenger, Telegram, X and more.",
       "hosting": "self-hosted",
-      "license": "mit"
+      "license": "mit",
+      "verified": false
     }
   ]
 }

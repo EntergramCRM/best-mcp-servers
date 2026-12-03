@@ -5,3 +5,4 @@ category: telegram-mcp
 description: One sentence, under 160 characters, saying what it does and for whom.
 hosting: self-hosted
 license: mit
+# verified_link: https://example.com/listed-on   # optional, see CONTRIBUTING.md#get-verified
