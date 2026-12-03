@@ -10,7 +10,7 @@ Thanks for adding to the list. Listing is free, and every project that passes th
 2. Copy `entries/_template.yaml.example` to `entries/<your-project>.yaml` (lowercase, dashes).
 3. Fill it in and open a pull request. One project per pull request.
 
-You don't need to edit `README.md`. It is generated from `entries/` after merge.
+You don't need to edit `README.md`. Maintainers regenerate it from `entries/` (`npm run build`).
 
 **Option B: issue form**
 
@@ -45,6 +45,26 @@ Categories: `telegram-mcp`, `whatsapp-mcp`, `other-mcp`, `bridges`, `inbox-helpd
 - Scrapers that harvest group members or personal data
 - Projects with no working code, docs or website, or with no way to try them (open source, free tier or trial)
 - Duplicates, forks with no changes, and repos with no push in the last 12 months
+
+## Get verified
+
+Verified projects get a **Verified** mark and are shown at the top of their category, here and on [entergram.com/best-mcp-servers](https://www.entergram.com/best-mcp-servers). It is free.
+
+1. Show the badge on a page of your own website or in your README:
+
+   ```markdown
+   [![Listed on Best MCP Servers](https://raw.githubusercontent.com/EntergramCRM/best-mcp-servers/main/assets/badge.svg)](https://www.entergram.com/best-mcp-servers)
+   ```
+
+   ```html
+   <a href="https://www.entergram.com/best-mcp-servers"><img src="https://raw.githubusercontent.com/EntergramCRM/best-mcp-servers/main/assets/badge.svg" alt="Listed on Best MCP Servers" width="196" height="28"></a>
+   ```
+
+2. Add `verified_link:` to your entry with the URL of that page, and open a pull request.
+
+**Where to put it.** We recommend a "Listed on" or "As featured in" page that collects the directories and marketplaces your project appears in, like [ours](https://www.entergram.com/listed-on). It is useful to your visitors and reads better than a link in every page footer. Your README or docs page is fine too.
+
+The check runs on every pull request and again each month. If the badge is gone, the entry goes back to a normal listing; it stays listed either way.
 
 ## What happens after you submit
 

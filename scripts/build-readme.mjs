@@ -7,6 +7,8 @@ const START = "<!-- list:start -->";
 const END = "<!-- list:end -->";
 const entries = loadEntries();
 
+// Maintainer's picks first, then verified entries, then the rest by name.
+const rank = (e) => (e.maintainer_pick ? 2 : e.verified_link ? 1 : 0);
 const anchor = (t) => t.toLowerCase().replace(/[^a-z0-9 -]/g, "").replace(/ /g, "-");
 
 let out = "## Contents\n\n";
@@ -15,12 +17,12 @@ for (const [, c] of Object.entries(CATEGORIES)) out += `- [${c.title}](#${anchor
 for (const [key, c] of Object.entries(CATEGORIES)) {
   const list = entries
     .filter((e) => e.category === key)
-    .sort((a, b) => (b.maintainer_pick ? 1 : 0) - (a.maintainer_pick ? 1 : 0) || a.name.localeCompare(b.name));
+    .sort((a, b) => rank(b) - rank(a) || a.name.localeCompare(b.name));
   out += `\n## ${c.title}\n\n${c.blurb}\n\n`;
   if (!list.length) { out += "_Nothing listed yet. [Add the first one](CONTRIBUTING.md)._\n"; continue; }
   for (const e of list) {
     const tags = [e.hosting, e.license].filter(Boolean).map((t) => `\`${t}\``).join(" ");
-    const pick = e.maintainer_pick ? " **Maintainer's pick** (built by Entergram)." : "";
+    const pick = e.maintainer_pick ? " **Maintainer's pick** (built by Entergram)." : e.verified_link ? " ✅ Verified." : "";
     const repo = e.repo && e.repo !== e.url ? ` ([source](${e.repo}))` : "";
     out += `- [${e.name}](${e.url})${repo}: ${e.description}${pick} ${tags}\n`;
   }
@@ -50,7 +52,7 @@ const json = JSON.stringify({
   maintainer: { name: "Entergram", url: "https://www.entergram.com" },
   license: "CC0-1.0",
   categories: CATEGORIES,
-  entries: entries.map(({ file, ...e }) => ({ id: file.replace(/\.ya?ml$/, ""), ...e })),
+  entries: entries.map(({ file, verified_link, ...e }) => ({ id: file.replace(/\.ya?ml$/, ""), ...e, verified: Boolean(verified_link) })),
 }, null, 2) + "\n";
 let llms = "# Best MCP Servers\n\n> Curated directory of the best MCP servers, free and paid, starting with Telegram, WhatsApp, Signal and other messaging apps, plus bridges, unified inboxes and libraries. Maintained by Entergram. Listing is free.\n";
 for (const [key, c] of Object.entries(CATEGORIES)) {

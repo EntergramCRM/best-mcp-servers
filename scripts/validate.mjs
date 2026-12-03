@@ -3,6 +3,7 @@
 import { loadEntries, slugOf, CATEGORIES, REQUIRED, HOSTING, BANNED } from "./lib.mjs";
 
 const online = process.argv.includes("--online");
+const LINK_BACK = /href=["']https?:\/\/(www\.)?(entergram\.com\/best-mcp-servers|github\.com\/EntergramCRM\/best-mcp-servers)/i;
 const errors = [];
 const seen = new Map();
 
@@ -15,12 +16,23 @@ for (const e of loadEntries()) {
   if (e.hosting && !HOSTING.includes(e.hosting)) errors.push(`${where}: hosting must be one of ${HOSTING.join(", ")}`);
   if (e.description && e.description.length > 160) errors.push(`${where}: description is over 160 characters`);
   if (e.description && /[–—]/.test(e.description)) errors.push(`${where}: use a comma or period instead of a long dash`);
-  for (const k of ["url", "repo", "website"]) if (e[k] && !/^https:\/\//.test(e[k])) errors.push(`${where}: "${k}" must start with https://`);
+  for (const k of ["url", "repo", "website", "verified_link"]) if (e[k] && !/^https:\/\//.test(e[k])) errors.push(`${where}: "${k}" must start with https://`);
   const text = `${e.name} ${e.description}`.toLowerCase();
   for (const w of BANNED) if (text.includes(w)) errors.push(`${where}: "${w}" is out of scope (see CONTRIBUTING.md)`);
   const key = (e.repo || e.url || "").toLowerCase().replace(/\/$/, "");
   if (seen.has(key)) errors.push(`${where}: duplicate of entries/${seen.get(key)}`);
   seen.set(key, e.file);
+
+  if (online && e.verified_link) {
+    // A verified entry must link back to the list from the page it names.
+    try {
+      const res = await fetch(e.verified_link, { headers: { "User-Agent": "best-mcp-servers-validator" }, redirect: "follow" });
+      const html = res.ok ? await res.text() : "";
+      if (!LINK_BACK.test(html)) errors.push(`${where}: verified_link does not link to the list (see CONTRIBUTING.md#get-verified)`);
+    } catch {
+      errors.push(`${where}: verified_link could not be opened`);
+    }
+  }
 
   if (online && e.repo && e.repo.startsWith("https://github.com/")) {
     const path = e.repo.replace("https://github.com/", "").replace(/\/$/, "");
