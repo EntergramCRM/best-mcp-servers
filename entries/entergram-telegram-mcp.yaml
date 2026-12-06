@@ -1,8 +1,8 @@
 name: Telegram MCP by Entergram
 url: https://www.entergram.com/telegram-mcp
-repo: https://github.com/EntergramCRM/Telegram-MCP
+repo: https://github.com/EntergramCRM/Entergram-MCPServer
 category: telegram-mcp
-description: "Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy."
+description: "Hosted MCP for many personal Telegram accounts, with a free plan that includes 2 accounts. One OAuth connection covers them all, each on its own proxy."
 hosting: hosted
 maintainer_pick: true
 access: read-write
