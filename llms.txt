@@ -7,7 +7,7 @@
 - [mcp-telegram (beautyfree)](https://github.com/beautyfree/mcp-telegram): MTProto server with setup guides for Claude, Cursor, VS Code, Codex and Cline. (self-hosted, mit)
 - [telegram-mcp (chaindead)](https://github.com/chaindead/telegram-mcp): Go server for dialogs, messages, drafts and read status on a personal Telegram account. (self-hosted, mit)
 - [telegram-mcp (chigwell)](https://github.com/chigwell/telegram-mcp): Telethon-based server that lets MCP clients read chats, manage groups and send messages from your own account. Supports several accounts. (self-hosted, apache-2.0)
-- [Telegram MCP by Entergram](https://www.entergram.com/telegram-mcp): Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy. (hosted)
+- [Telegram MCP by Entergram](https://www.entergram.com/telegram-mcp): Hosted MCP for many personal Telegram accounts, with a free plan that includes 2 accounts. One OAuth connection covers them all, each on its own proxy. (hosted)
 - [fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram): MTProto gateway with a small tool set, multi-user HTTP or stdio transport. (self-hosted, mit)
 - [Telegram-mcp (Rust)](https://github.com/KiaroSama/Telegram-mcp): Native Rust server built on grammers with a very large tool set covering most of the Telegram API. (self-hosted, gpl-3.0)
 - [mcp-telegram](https://github.com/mcp-telegram/mcp-telegram): Connects a personal Telegram account to Claude, ChatGPT, Cursor and other MCP clients. (self-hosted, mit)

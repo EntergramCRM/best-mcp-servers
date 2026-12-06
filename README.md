@@ -26,7 +26,7 @@ Maintained by [Entergram](https://www.entergram.com). Machine-readable copies: [
 
 Connect Telegram accounts to Claude, ChatGPT, Cursor and other MCP clients.
 
-- [Telegram MCP by Entergram](https://www.entergram.com/telegram-mcp) ([source](https://github.com/EntergramCRM/Telegram-MCP)): Hosted MCP for many personal Telegram accounts. One OAuth connection covers every account on your seat, each on its own proxy. **Maintainer's pick** (built by Entergram). `hosted`
+- [Telegram MCP by Entergram](https://www.entergram.com/telegram-mcp) ([source](https://github.com/EntergramCRM/Entergram-MCPServer)): Hosted MCP for many personal Telegram accounts, with a free plan that includes 2 accounts. One OAuth connection covers them all, each on its own proxy. **Maintainer's pick** (built by Entergram). `hosted`
 - [fast-mcp-telegram](https://github.com/leshchenko1979/fast-mcp-telegram): MTProto gateway with a small tool set, multi-user HTTP or stdio transport. `self-hosted` `mit`
 - [mcp-telegram](https://github.com/mcp-telegram/mcp-telegram): Connects a personal Telegram account to Claude, ChatGPT, Cursor and other MCP clients. `self-hosted` `mit`
 - [mcp-telegram (beautyfree)](https://github.com/beautyfree/mcp-telegram): MTProto server with setup guides for Claude, Cursor, VS Code, Codex and Cline. `self-hosted` `mit`
@@ -96,7 +96,7 @@ Some are, some are not. Open-source entries show their license and are free to s
 Self-hosted servers run on your own machine and usually need your own API credentials or session. Hosted servers run for you and usually connect with OAuth. Each entry is tagged.
 
 **Is there a Telegram MCP for several accounts?**
-Yes. The [Telegram MCP](https://www.entergram.com/telegram-mcp) by Entergram is hosted and covers many personal Telegram accounts through one OAuth connection. Some self-hosted servers, such as chigwell/telegram-mcp, also support several accounts with one session per account.
+Yes. The [Telegram MCP](https://www.entergram.com/telegram-mcp) by Entergram is hosted and covers many personal Telegram accounts through one OAuth connection. Its free plan includes 2 Telegram accounts. Some self-hosted servers, such as chigwell/telegram-mcp, also support several accounts with one session per account.
 
 **How do I get my MCP server listed?**
 Add one YAML file in `entries/` and open a pull request, or use the issue form. See [CONTRIBUTING.md](CONTRIBUTING.md). Starring the repo is optional and only moves your pull request up the review queue.
